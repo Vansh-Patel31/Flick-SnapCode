@@ -7,9 +7,9 @@ A lightweight, zero-framework, **100% client-side** browser studio for creating 
 ![Zero Frameworks](https://img.shields.io/badge/stack-HTML%20%7C%20CSS%20%7C%20JS-brightgreen)
 ![Privacy First](https://img.shields.io/badge/privacy-100%25%20client--side-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
-[![Live Demo](https://img.shields.io/badge/demo-live-black)](https://flick-works.github.io/Flick-SnapCode/)
+[![Live Demo](https://img.shields.io/badge/demo-live-black)](https://vansh-patel31.github.io/Flick-SnapCode/)
 
-**[Try Live Demo →](https://flick-works.github.io/Flick-SnapCode/)**
+**[Try Live Demo →](https://vansh-patel31.github.io/Flick-SnapCode/)**
 
 ---
 
